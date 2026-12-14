@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tres</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+    body {
+      margin: 0;
+      background: linear-gradient(135deg, #fceabb, #f8b500);
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      color: #3a1a00;
+      overflow-x: hidden;
+      padding: 20px;
+    }
+
+    .container {
+      background: #fff3d6;
+      border-radius: 15px;
+      max-width: 600px;
+      width: 100%;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+      padding: 30px;
+      text-align: center;
+    }
+
+    h1 {
+      font-weight: 700;
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+      color: #c06c00;
+    }
+
+    #reason {
+      font-size: 1.3rem;
+      margin: 40px 0 50px;
+      min-height: 120px;
+      line-height: 1.5;
+    }
+
+    button {
+      background-color: #c06c00;
+      border: none;
+      color: white;
+      padding: 12px 30px;
+      font-size: 1.1rem;
+      border-radius: 30px;
+      cursor: pointer;
+      box-shadow: 0 5px 15px rgba(192, 108, 0, 0.5);
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #a05a00;
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: #7a4c00;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Happy 3rd Monthsary! ^^</h1>
+    <div id="reason"></div>
+    <button id="nextBtn">Keep pushing this button po to read hehe</button>
+    <footer>Made with love, puyat, and countless retries just for you.</footer>
+  </div>
+
+  <script>
+    const reasons = [
+      "I don't recall anything that had happen after the month of November, but happy 3rd monthsary, baby! I only remember that this month started something else",
+      "We do really love recalling what we have done last year, no? I can't believe I found someone who's also as nostalgic as me, someone who will look back to the good past.",
+      "Even if I don't show it too much, I am also amazed of how we are right now from what we are last year."
+      "I remember, the time na nagtatalo pa kung sino magbibitbit ng hawak ni Mae. Omg, so pa-pwet kayo pareho",
+      "However, I get your perspective on that, you have an exception when it comes to something like that.",
+  
+  
+  
+  
+  ];
+
+    let currentIndex = 0;
+    const reasonEl = document.getElementById('reason');
+    const btn = document.getElementById('nextBtn');
+
+    function showReason(index) {
+      reasonEl.textContent = reasons[index];
+    }
+
+    btn.addEventListener('click', () => {
+      currentIndex++;
+      if (currentIndex >= reasons.length) {
+        currentIndex = 0;
+      }
+      showReason(currentIndex);
+    });
+
+    // Show the first reason initially
+    showReason(currentIndex);
+  </script>
+</body>
+</html>
